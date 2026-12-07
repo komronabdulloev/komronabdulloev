@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="komron@tashkent terminal — Komron Abdulloev, Software QA Engineer">
+  <defs>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="t1"><rect x="0" y="50" height="30" width="0"><animate attributeName="width" begin="0.4s" dur="0.9s" fill="freeze" calcMode="discrete" values="0;196;205;214;223;232;241;250;860" keyTimes="0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;1"/></rect></clipPath>
+    <clipPath id="t2"><rect x="0" y="232" height="30" width="0"><animate attributeName="width" begin="2.6s" dur="1.1s" fill="freeze" calcMode="discrete" values="0;196;214;232;250;268;286;304;322;340;860" keyTimes="0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9;1"/></rect></clipPath>
+    <clipPath id="t3"><rect x="0" y="368" height="30" width="0"><animate attributeName="width" begin="4.6s" dur="1.0s" fill="freeze" calcMode="discrete" values="0;196;214;232;250;268;286;304;322;860" keyTimes="0;0.11;0.22;0.33;0.44;0.55;0.66;0.77;0.88;1"/></rect></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 15px; white-space: pre; }
+    .ink { fill: #e2e2f0; }
+    .dim { fill: #8888aa; }
+    .acc { fill: #e8a87c; }
+    .acc2 { fill: #f0c4a4; }
+    .good { fill: #7ec89b; }
+    .banner { font-size: 15px; fill: #e8a87c; }
+    .fade { opacity: 0; animation: in 0.35s ease-out forwards; }
+    .d1 { animation-delay: 1.4s; } .d2 { animation-delay: 1.6s; } .d3 { animation-delay: 1.8s; } .d4 { animation-delay: 2.0s; } .d5 { animation-delay: 2.2s; }
+    .d6 { animation-delay: 2.35s; }
+    .d7 { animation-delay: 3.8s; } .d8 { animation-delay: 3.95s; } .d9 { animation-delay: 4.1s; } .d10 { animation-delay: 4.25s; }
+    .cursor { opacity: 0; animation: in 0s 5.6s forwards, blink 1s steps(1) 5.6s infinite; }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+  </style>
+
+  <!-- window -->
+  <rect x="1" y="1" width="858" height="418" rx="12" fill="#1a1a2e" stroke="#34344f"/>
+  <path d="M1 13 a12 12 0 0 1 12 -12 h834 a12 12 0 0 1 12 12 v25 h-858 z" fill="#252540"/>
+  <line x1="1" y1="38" x2="859" y2="38" stroke="#34344f"/>
+  <circle cx="24" cy="19.5" r="6.5" fill="#ff5f57"/>
+  <circle cx="45" cy="19.5" r="6.5" fill="#ffbd2e"/>
+  <circle cx="66" cy="19.5" r="6.5" fill="#28c840"/>
+  <text x="430" y="24.5" text-anchor="middle" class="mono dim" style="font-size:13px">komron@tashkent: ~ — zsh</text>
+
+  <!-- $ whoami -->
+  <g clip-path="url(#t1)">
+    <text x="24" y="70" class="mono" xml:space="preserve"><tspan class="acc">komron@tashkent</tspan><tspan class="dim">:~$ </tspan><tspan class="ink">whoami</tspan></text>
+  </g>
+
+  <!-- KOMRON banner -->
+  <g class="mono banner" filter="url(#glow)" xml:space="preserve">
+    <text x="24" y="100" class="fade d1">██   ██  █████  ██   ██ ██████   █████  ██   ██</text>
+    <text x="24" y="117" class="fade d2">██  ██  ██   ██ ███ ███ ██   ██ ██   ██ ███  ██</text>
+    <text x="24" y="134" class="fade d3">█████   ██   ██ ██ █ ██ ██████  ██   ██ ██ █ ██</text>
+    <text x="24" y="151" class="fade d4">██  ██  ██   ██ ██   ██ ██  ██  ██   ██ ██  ███</text>
+    <text x="24" y="168" class="fade d5">██   ██  █████  ██   ██ ██   ██  █████  ██   ██</text>
+  </g>
+
+  <text x="24" y="206" class="mono fade d6" xml:space="preserve"><tspan class="ink">Komron Abdulloev</tspan><tspan class="dim">  ·  </tspan><tspan class="acc2">Software QA Engineer</tspan><tspan class="dim">  ·  Tashkent, Uzbekistan</tspan></text>
+
+  <!-- $ cat capabilities -->
+  <g clip-path="url(#t2)">
+    <text x="24" y="252" class="mono" xml:space="preserve"><tspan class="acc">komron@tashkent</tspan><tspan class="dim">:~$ </tspan><tspan class="ink">cat capabilities</tspan></text>
+  </g>
+  <g class="mono" xml:space="preserve">
+    <text x="24" y="280" class="fade d7"><tspan class="dim">Test       </tspan><tspan class="ink">Manual + Automated</tspan></text>
+    <text x="24" y="300" class="fade d8"><tspan class="dim">Automate   </tspan><tspan class="ink">Playwright, Cypress, Selenium, Appium, Maestro</tspan></text>
+    <text x="24" y="320" class="fade d9"><tspan class="dim">Lead       </tspan><tspan class="ink">QA teams from zero</tspan></text>
+    <text x="24" y="340" class="fade d10"><tspan class="dim">Domains    </tspan><tspan class="ink">Fintech, Banking, Web3, EdTech</tspan></text>
+  </g>
+
+  <!-- $ open komronz.com -->
+  <g clip-path="url(#t3)">
+    <text x="24" y="388" class="mono" xml:space="preserve"><tspan class="acc">komron@tashkent</tspan><tspan class="dim">:~$ </tspan><tspan class="ink">open komronz.com</tspan></text>
+  </g>
+  <rect x="342" y="375" width="9" height="17" fill="#e8a87c" class="cursor"/>
+
+</svg>

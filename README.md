@@ -1,34 +1,80 @@
-### Hi there 👋 I am Komron, a Software Tester.
-- Check out my [blog](https://t.me/abdulloyevkomron) and my [portfolio](www.komronz.com).
-- I’m currently working at [Agrobank](https://my.agrobank.uz/).
+<a href="https://komronz.com">
+  <img src="./assets/terminal.svg" alt="komron@tashkent — Komron Abdulloev, Software QA Engineer" width="100%" />
+</a>
 
-<h3 align="left">Connect with me:</h3>
-
-<p align="left">
-  <a href="https://linkedin.com/in/komronabdulloev" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="komronabdulloev" height="30" width="40" />
-  </a>
-   
-  <a href="https://instagram.com/komron_23" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="komron_23" height="30" width="40" />
-  </a>
-  
-  <a href="https://www.leetcode.com/komronabdulloev" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="komronabdulloev" height="30" width="40" />
-  </a>
+<p>
+  <a href="https://komronz.com"><img src="https://img.shields.io/badge/%24_open-komronz.com-e8a87c?style=flat-square&labelColor=1a1a2e" alt="komronz.com" /></a>
+  <a href="https://linkedin.com/in/komronabdulloev"><img src="https://img.shields.io/badge/linkedin-komronabdulloev-e8a87c?style=flat-square&labelColor=1a1a2e&logo=linkedin&logoColor=e8a87c" alt="LinkedIn" /></a>
+  <a href="https://t.me/abdulloyevkomron"><img src="https://img.shields.io/badge/telegram-abdulloyevkomron-e8a87c?style=flat-square&labelColor=1a1a2e&logo=telegram&logoColor=e8a87c" alt="Telegram" /></a>
+  <a href="https://leetcode.com/u/komronabdulloev"><img src="https://img.shields.io/badge/leetcode-komronabdulloev-e8a87c?style=flat-square&labelColor=1a1a2e&logo=leetcode&logoColor=e8a87c" alt="LeetCode" /></a>
+  <a href="https://instagram.com/komron_23"><img src="https://img.shields.io/badge/instagram-komron__23-e8a87c?style=flat-square&labelColor=1a1a2e&logo=instagram&logoColor=e8a87c" alt="Instagram" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-  </a>
+### `~$ cat about.txt`
 
-   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a>
-  
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-  </a>  
-</p>
+QA Engineer with **3 years** across fintech, banking, crypto/Web3 and EdTech.
+Built the QA function at **OSON** — a fintech serving millions of users across the CIS, the UAE and global markets — from zero.
+Now I own end-to-end QA across mobile, backend and CRM at **Cambridge Learning Center**, combining manual and automated testing with AI-assisted, agentic workflows.
+Founder of **[StarsOl](https://t.me/starsoluzbot)** — so I test like someone who ships.
+
+### `~$ ls ./work`
+
+| | role | company | when |
+|:-:|---|---|---|
+| ● | Software QA Engineer | **Cambridge Learning Center** | Jan 2026 — now |
+| ● | Software QA Engineer | **Jahon School** | Jan 2026 — now |
+| ● | QA Engineer (Freelance) | **Upwork** | Sep 2023 — now |
+| ○ | Lead Software QA Engineer | **OSON** | May 2025 — Feb 2026 |
+| ○ | QA Engineer | **Agrobank** | Dec 2023 — Sep 2024 |
+| ○ | QA Engineer | **Udevs** | 2023 |
+| ○ | Manual QA Engineer (Intern) | **Najot Ta'lim** | 2023 |
+
+### `~$ starsol --status`
+
+```text
+● live · starsol.uz
+StarsOl — Uzbekistan's #1 marketplace for Telegram Stars, Premium & NFT gifts, paid in so'm.
+role   Founder & Product Lead
+stack  Next.js · Django · PostgreSQL · TON · Telegram Bot API
+```
+
+### `~$ ls ./skills`
+
+**automation**&nbsp;
+<img src="https://img.shields.io/badge/Playwright-1a1a2e?style=flat-square&logo=playwright&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Cypress-1a1a2e?style=flat-square&logo=cypress&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Selenium-1a1a2e?style=flat-square&logo=selenium&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Appium-1a1a2e?style=flat-square&logo=appium&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Maestro-1a1a2e?style=flat-square" />
+<img src="https://img.shields.io/badge/Katalon-1a1a2e?style=flat-square" />
+<img src="https://img.shields.io/badge/Cucumber-1a1a2e?style=flat-square&logo=cucumber&logoColor=e8a87c" />
+
+**api · perf**&nbsp;
+<img src="https://img.shields.io/badge/Postman-1a1a2e?style=flat-square&logo=postman&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Swagger-1a1a2e?style=flat-square&logo=swagger&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/JMeter-1a1a2e?style=flat-square&logo=apachejmeter&logoColor=e8a87c" />
+
+**mobile**&nbsp;
+<img src="https://img.shields.io/badge/Android_Studio-1a1a2e?style=flat-square&logo=androidstudio&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Xcode-1a1a2e?style=flat-square&logo=xcode&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Flutter-1a1a2e?style=flat-square&logo=flutter&logoColor=e8a87c" />
+
+**code · data**&nbsp;
+<img src="https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Java-1a1a2e?style=flat-square&logo=openjdk&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/JavaScript-1a1a2e?style=flat-square&logo=javascript&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/TypeScript-1a1a2e?style=flat-square&logo=typescript&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/PostgreSQL-1a1a2e?style=flat-square&logo=postgresql&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/MySQL-1a1a2e?style=flat-square&logo=mysql&logoColor=e8a87c" />
+
+**ci · tools**&nbsp;
+<img src="https://img.shields.io/badge/Git-1a1a2e?style=flat-square&logo=git&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/GitHub_Actions-1a1a2e?style=flat-square&logo=githubactions&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Linux-1a1a2e?style=flat-square&logo=linux&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Jira-1a1a2e?style=flat-square&logo=jira&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Confluence-1a1a2e?style=flat-square&logo=confluence&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Figma-1a1a2e?style=flat-square&logo=figma&logoColor=e8a87c" />
+
+---
+
+<sub><code>~$ open komronz.com</code> — the full terminal, in EN · RU · TJ · UZ.</sub>

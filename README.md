@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://komronz.com"><img src="https://img.shields.io/badge/%24_open-komronz.com-e8a87c?style=flat-square&labelColor=1a1a2e" alt="komronz.com" /></a>
-  <a href="https://linkedin.com/in/komronabdulloev"><img src="https://img.shields.io/badge/linkedin-komronabdulloev-e8a87c?style=flat-square&labelColor=1a1a2e&logo=linkedin&logoColor=e8a87c" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/komronabdulloev"><img src="https://img.shields.io/badge/linkedin-komronabdulloev-e8a87c?style=flat-square&labelColor=1a1a2e" alt="LinkedIn" /></a>
   <a href="https://t.me/abdulloyevkomron"><img src="https://img.shields.io/badge/telegram-abdulloyevkomron-e8a87c?style=flat-square&labelColor=1a1a2e&logo=telegram&logoColor=e8a87c" alt="Telegram" /></a>
   <a href="https://leetcode.com/u/komronabdulloev"><img src="https://img.shields.io/badge/leetcode-komronabdulloev-e8a87c?style=flat-square&labelColor=1a1a2e&logo=leetcode&logoColor=e8a87c" alt="LeetCode" /></a>
   <a href="https://instagram.com/komron_23"><img src="https://img.shields.io/badge/instagram-komron__23-e8a87c?style=flat-square&labelColor=1a1a2e&logo=instagram&logoColor=e8a87c" alt="Instagram" /></a>
@@ -41,7 +41,7 @@ stack  Next.js · Django · PostgreSQL · TON · Telegram Bot API
 ### `~$ ls ./skills`
 
 **automation**&nbsp;
-<img src="https://img.shields.io/badge/Playwright-1a1a2e?style=flat-square&logo=playwright&logoColor=e8a87c" />
+<img src="https://img.shields.io/badge/Playwright-1a1a2e?style=flat-square" />
 <img src="https://img.shields.io/badge/Cypress-1a1a2e?style=flat-square&logo=cypress&logoColor=e8a87c" />
 <img src="https://img.shields.io/badge/Selenium-1a1a2e?style=flat-square&logo=selenium&logoColor=e8a87c" />
 <img src="https://img.shields.io/badge/Appium-1a1a2e?style=flat-square&logo=appium&logoColor=e8a87c" />
